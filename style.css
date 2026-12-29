@@ -1116,14 +1116,17 @@ div[id^="monetag"] {
     }
 
     .top-buttons .IA-Image {
-        position: fixed;
-        left: 10px;
-        right: auto;
-        top: 115px;
-        margin: 0;
-        height: auto;
-        min-height: 65px;
-    }
+    position: fixed;
+    left: 10px;
+    right: auto;
+    top: 115px;
+    margin: 0;
+    width: 230px;
+    min-width: 230px;
+    height: auto;
+    min-height: 65px;
+    box-sizing: border-box;
+   }
 
 }
 
