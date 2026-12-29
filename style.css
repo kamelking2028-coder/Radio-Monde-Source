@@ -1104,4 +1104,26 @@ div[id^="monetag"] {
         grid-template-columns: repeat(2, 1fr);
     }
 }
+/* PC uniquement : LIVE et IA-Images à gauche */
+@media screen and (min-width: 769px) {
+
+    .top-buttons .live-button {
+        position: fixed;
+        left: 10px;
+        right: auto;
+        top: 10px;
+        margin: 0;
+    }
+
+    .top-buttons .IA-Image {
+        position: fixed;
+        left: 10px;
+        right: auto;
+        top: 115px;
+        margin: 0;
+        height: auto;
+        min-height: 65px;
+    }
+
+}
 
